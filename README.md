@@ -1,4 +1,13 @@
 # Secure Digital Document Management System (Secure-DMS)
+> ## 🎥 Demo & Live Status
+> The full working system is shown in the demo video. The hosted version is currently
+> offline because our AWS credits are exhausted, but the project runs locally with the steps
+> in the setup guide.
+>
+> 🎥 **Demo Video:** [Demo Link](https://youtu.be/DE3uzbaq5v0?si=jb3SSOZsUPW7Wbqe)
+> 🐳 **Run locally:** [Setup Guide](#-installation--setup-guide)
+
+---
 
 > **Enterprise-Grade Cryptographic Document Management System for Legal, Police, and Investigation Documents.**  
 > Featuring Direct MinIO S3 Object Storage, MySQL Metadata Indexing, SHA-256 Integrity Verification, 2048-bit RSA-PSS Digital Signatures, Strict File Type Consistency, and an Immutable Forensic Audit Trail.
