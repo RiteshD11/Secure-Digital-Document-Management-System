@@ -1,6 +1,6 @@
 # Secure Digital Document Management System (Secure-DMS)
 > ## 🎥 Demo & Live Status
-> The full working system is shown in the demo video . The hosted version is currently
+> The full working system is shown in the demo video. The hosted version is currently
 > offline because our AWS credits are exhausted, but the project runs locally with the steps
 > in the setup guide.
 >
