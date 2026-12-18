@@ -1,11 +1,15 @@
 # Secure Digital Document Management System (Secure-DMS)
-> ## 🎥 Demo & Live Status
-> The full working system is shown in the demo video. The hosted version is currently
-> offline because our AWS credits are exhausted, but the project runs locally with the steps
-> in the setup guide.
->
-> 🎥 **Demo Video:** [Demo Link](https://youtu.be/DE3uzbaq5v0?si=jb3SSOZsUPW7Wbqe)
-> 🐳 **Run locally:** [Setup Guide](#-installation--setup-guide)
+
+## 🎥 Demo & Live Status
+
+The full working system is demonstrated in the demo video. The **improved frontend prototype is now available online**, showcasing the modern UI and user experience.
+
+The complete backend system is currently offline due to exhausted AWS credits but can be run locally using the installation guide.
+
+- 🌐 **Live Demo (Frontend Prototype):** [e-Sanraksha](https://e-sanraksha.vercel.app)
+- 🎥 **Demo Video:** [Watch on YouTube](https://youtu.be/DE3uzbaq5v0?si=jb3SSOZsUPW7Wbqe0)
+- 🐳 **Run Locally:** [Installation & Setup Guide](#-installation--setup-guide)
+
 
 ---
 
